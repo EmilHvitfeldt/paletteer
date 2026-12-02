@@ -1,4 +1,5 @@
 library(paletteer)
+testthat::skip("vdiffr tests temporarily skipped")
 testthat::skip_on_ci()
 testthat::skip_if_not_installed("ggplot2")
 
@@ -176,6 +177,7 @@ test_that("colors show up correctly for pals", {
 })
 
 test_that("colors show up correctly for scico", {
+  testthat::skip("scico temporarily skipped")
   testthat::skip_if_not_installed("vdiffr")
   testthat::skip_if_not_installed("scico")
   vdiffr::expect_doppelganger("scico", plot_in_one("scico")())

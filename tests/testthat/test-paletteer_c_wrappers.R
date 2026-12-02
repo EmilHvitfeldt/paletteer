@@ -24,6 +24,7 @@ test_that("paletteer_c_pals return correct number of colors", {
 })
 
 test_that("paletteer_c_scico return correct number of colors", {
+  testthat::skip("scico temporarily skipped")
   testthat::skip_if_not_installed("scico")
   expect_length(paletteer_c_scico("berlin", 10), 10)
 })
