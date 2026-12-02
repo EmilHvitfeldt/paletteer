@@ -1,5 +1,7 @@
 # paletteer (development version)
 
+* Made changes to tests to allow for easy CRAN admission of other packages.
+
 # paletteer 1.7.0
 
 * Updated argument checking to be more precise and uniform. (#174)
