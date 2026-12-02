@@ -4,6 +4,8 @@
 
 ## paletteer 1.7.0
 
+CRAN release: 2026-01-08
+
 - Updated argument checking to be more precise and uniform.
   ([\#174](https://github.com/EmilHvitfeldt/paletteer/issues/174))
 - Add missing scico palettes.
