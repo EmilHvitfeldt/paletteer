@@ -16,7 +16,14 @@ pal_pal <- function(palette, direction, dynamic) {
     }
   } else {
     function(n) {
-      paletteer_d(palette = palette, direction = direction)
+      colors <- paletteer_d(palette = palette, direction = direction)
+      available <- length(colors)
+      if (n > available) {
+        cli::cli_abort(
+          "{.val {palette}} has {available} color{?s}. The scale needs {n}."
+        )
+      }
+      colors
     }
   }
 }
