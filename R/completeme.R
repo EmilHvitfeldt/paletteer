@@ -63,11 +63,16 @@ current_function <- function(env) {
   fun
 }
 
-is_first_argument <- function(env) {
-  buffer <- env[["linebuffer"]]
-  !is.na(rematch2::re_match(buffer, "[^[:space:](]+[(][^[:space:]=,]*$")$.match)
+first_argument <- function(env) {
+  line <- env[["linebuffer"]]
+  if (!is.null(env[["end"]])) {
+    line <- substr(line, 1L, env[["end"]])
+  }
+  rematch2::re_match(
+    line,
+    "(?<fun>[[:alnum:]_.:]+)[(][[:space:]]*(?<argument>[^=,()]*)$"
+  )
 }
-
 
 populate <- function(env) {
   fun <- current_function(env)
@@ -123,23 +128,20 @@ paletteer_d_completer <- function(env) {
     "scale_fill_paletteer_d"
   )
 
-  if (
-    !(current_function(env) %in%
-      c(c_funs, d_funs, "paletteer_dynamic") &&
-      is_first_argument(env))
-  ) {
+  call <- first_argument(env)
+  fun <- sub("^paletteer:::?", "", call$fun)
+  choices <- if (fun %in% c_funs) {
+    c_names
+  } else if (fun %in% d_funs) {
+    d_names
+  } else if (identical(fun, "paletteer_dynamic")) {
+    dym_names
+  } else {
     return(NULL)
   }
 
-  if (current_function(env) %in% c_funs) {
-    return(paste0('"', c_names, '"'))
-  }
-  if (current_function(env) %in% d_funs) {
-    return(paste0('"', d_names, '"'))
-  }
-  if (current_function(env) == "paletteer_dynamic") {
-    return(paste0('"', dym_names, '"'))
-  }
+  prefix <- sub("^[\"'`]", "", trimws(call$argument))
+  sprintf('"%s"', choices[startsWith(choices, prefix)])
 }
 
 .onLoad <- function(lib, pkg) {
