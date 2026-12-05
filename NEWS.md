@@ -1,5 +1,7 @@
 # paletteer (development version)
 
+* Palette name completion now filters suggestions by the typed prefix (@M-Colley, #151).
+
 # paletteer 1.7.0
 
 * Updated argument checking to be more precise and uniform. (#174)
