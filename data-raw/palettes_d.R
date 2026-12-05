@@ -103,6 +103,9 @@ fishualize_pals <- split(
   fishualize::fishcolors$option
 )
 
+## flexoki --------------------------------------------------------------------
+flexoki_pals <- lapply(flexoki::flexoki, unname)
+
 ## futurevisions --------------------------------------------------------------
 futurevisions_names <- c(
   "venus",
@@ -566,6 +569,7 @@ palettes_d <- list(
   DresdenColor = DresdenColor_pals,
   feathers = feathers_pals,
   fishualize = fishualize_pals,
+  flexoki = flexoki_pals,
   futurevisions = futurevisions_pals,
   ggsci = ggsci_pals,
   ggpomological = ggpomological_pals,
