@@ -6,7 +6,7 @@
 \title{Names and version information for all included packages}
 \format{
 A data.frame with 5 variables and
-81 rows:
+82 rows:
 \describe{
 \item{Names}{character, name of package}
 \item{Github}{character, name of Github repository}

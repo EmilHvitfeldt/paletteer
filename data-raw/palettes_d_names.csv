@@ -530,6 +530,17 @@ fishualize,Zanclus_cornutus,5,qualitative,TRUE
 fishualize,Zapteryx_brevirostris,5,qualitative,TRUE
 fishualize,Zebrasoma_velifer,5,qualitative,TRUE
 fishualize,Zebrasoma_xanthurum,5,qualitative,TRUE
+flexoki,base,15,sequential,TRUE
+flexoki,blue,13,sequential,TRUE
+flexoki,cyan,13,sequential,TRUE
+flexoki,dark,8,qualitative,TRUE
+flexoki,green,13,sequential,TRUE
+flexoki,light,8,qualitative,TRUE
+flexoki,magenta,13,sequential,TRUE
+flexoki,orange,13,sequential,TRUE
+flexoki,purple,13,sequential,TRUE
+flexoki,red,13,sequential,TRUE
+flexoki,yellow,13,sequential,TRUE
 futurevisions,atomic_blue,3,qualitative,TRUE
 futurevisions,atomic_clock,5,qualitative,TRUE
 futurevisions,atomic_orange,3,qualitative,TRUE
