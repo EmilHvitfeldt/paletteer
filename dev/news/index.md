@@ -2,6 +2,13 @@
 
 ## paletteer (development version)
 
+## paletteer 1.7.1
+
+CRAN release: 2026-12-03
+
+- Made changes to tests to allow for easy CRAN admission of other
+  packages.
+
 ## paletteer 1.7.0
 
 CRAN release: 2026-01-08

@@ -21,4 +21,6 @@ Useful links:
 
 Authors:
 
+- Emil Hvitfeldt <emilhhvitfeldt@gmail.com>
+
 - See AUTHORS file.
