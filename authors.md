@@ -9,7 +9,7 @@
 ## Citation
 
 Source:
-[`inst/CITATION`](https://github.com/EmilHvitfeldt/paletteer/blob/v1.7.0/inst/CITATION)
+[`inst/CITATION`](https://github.com/EmilHvitfeldt/paletteer/blob/v1.7.1/inst/CITATION)
 
 Hvitfeldt E. (2021). paletteer: Comprehensive Collection of Color
 Palettes. version 1.3.0. https://github.com/EmilHvitfeldt/paletteer
