@@ -1,6 +1,6 @@
 ## Release Summary
 
-New palettes have been added.
+changes have been made to allow scico a smoother release
 
 ## R CMD check results
 

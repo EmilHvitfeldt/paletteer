@@ -2,6 +2,10 @@
 
 * Discrete ggplot2 scales report how many colors the palette provides and how many the plot needs (@M-Colley, #169).
 
+# paletteer 1.7.1
+
+* Made changes to tests to allow for easy CRAN admission of other packages.
+
 # paletteer 1.7.0
 
 * Updated argument checking to be more precise and uniform. (#174)
