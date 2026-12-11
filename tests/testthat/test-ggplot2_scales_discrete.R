@@ -60,6 +60,20 @@ test_that("scale_*_paletteer_d correctly assigns colors when dynamic = TRUE", {
   )
 })
 
+test_that("discrete scales report when a palette has too few colors", {
+  testthat::skip_if_not_installed("ggplot2")
+  data <- data.frame(x = 1:10, group = factor(1:10))
+  colour <- ggplot2::ggplot(data, ggplot2::aes(x, x, colour = group)) +
+    ggplot2::geom_point() +
+    scale_colour_paletteer_d("nord::frost")
+  fill <- ggplot2::ggplot(data, ggplot2::aes(x, x, fill = group)) +
+    ggplot2::geom_tile() +
+    scale_fill_paletteer_d("nord::frost", direction = -1)
+
+  expect_error(ggplot2::layer_data(colour), "nord::frost.*4 colors.*10")
+  expect_error(ggplot2::layer_data(fill), "nord::frost.*4 colors.*10")
+})
+
 test_that("scale_*_paletteer_d correctly used direction", {
   testthat::skip_if_not_installed("ggplot2")
   p1 <- ggplot2::ggplot(df, ggplot2::aes(x, y, colour = color)) +
