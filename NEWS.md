@@ -1,5 +1,7 @@
 # paletteer (development version)
 
+* Palette name completion now filters suggestions by the typed prefix (@M-Colley, #151).
+
 # paletteer 1.7.1
 
 * Made changes to tests to allow for easy CRAN admission of other packages.
