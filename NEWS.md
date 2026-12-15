@@ -1,5 +1,7 @@
 # paletteer (development version)
 
+* Added eleven Flexoki palettes (@M-Colley, #163).
+
 # paletteer 1.7.1
 
 * Made changes to tests to allow for easy CRAN admission of other packages.

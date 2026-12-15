@@ -17,6 +17,7 @@ paletteer_packages <- tibble::tribble(
   "dutchmasters"         , "EdwinTh/dutchmasters"             , "0.1.0"       , FALSE , NA        ,
   "feathers"             , "shandiya/feathers"                , "0.0.0.9000"  , FALSE , NA        ,
   "fishualize"           , "nschiett/fishualize"              , "0.2.3"       , TRUE  , "0.2.3"   ,
+  "flexoki"              , "christopherkenny/flexoki"        , "0.0.2"       , TRUE  , "0.0.2"   ,
   "futurevisions"        , "JoeyStanley/futurevisions"        , "0.1.1"       , FALSE , NA        ,
   #"gameofthrones"        , "aljrico/gameofthrones"            , "1.0.2"       , TRUE  , "1.0.2"   ,
   "ggpomological"        , "gadenbuie/ggpomological"          , "0.1.2"       , FALSE , NA        ,

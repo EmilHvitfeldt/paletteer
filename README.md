@@ -60,7 +60,7 @@ you need for a smooth transition of color:
 
 ![](man/figures/README-unnamed-chunk-4-1.png)<!-- -->
 
-This package includes 2893 palettes from 79 different packages and
+This package includes 2904 palettes from 80 different packages and
 information about these can be found in the following data.frames:
 `palettes_c_names`, `palettes_d_names` and `palettes_dynamic_names`.
 Additionally this [github
@@ -171,6 +171,7 @@ paletteer_c("nord::frost")
 | dutchmasters | [EdwinTh/dutchmasters - 0.1.0](https://github.com/EdwinTh/dutchmasters) | \- |
 | feathers | [shandiya/feathers - 0.0.0.9000](https://github.com/shandiya/feathers) | \- |
 | fishualize | [nschiett/fishualize - 0.2.3](https://github.com/nschiett/fishualize) | [0.2.3](https://CRAN.R-project.org/package=fishualize) |
+| flexoki | [christopherkenny/flexoki - 0.0.2](https://github.com/christopherkenny/flexoki) | [0.0.2](https://CRAN.R-project.org/package=flexoki) |
 | futurevisions | [JoeyStanley/futurevisions - 0.1.1](https://github.com/JoeyStanley/futurevisions) | \- |
 | ggpomological | [gadenbuie/ggpomological - 0.1.2](https://github.com/gadenbuie/ggpomological) | \- |
 | ggprism | [csdaw/ggprism - 1.0.7.9000](https://github.com/csdaw/ggprism) | [1.0.7](https://CRAN.R-project.org/package=ggprism) |
