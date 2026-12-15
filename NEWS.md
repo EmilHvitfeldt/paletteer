@@ -2,6 +2,10 @@
 
 * Added eleven Flexoki palettes (@M-Colley, #163).
 
+# paletteer 1.7.1
+
+* Made changes to tests to allow for easy CRAN admission of other packages.
+
 # paletteer 1.7.0
 
 * Updated argument checking to be more precise and uniform. (#174)
