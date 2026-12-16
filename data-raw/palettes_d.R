@@ -324,6 +324,13 @@ MoMAColors_pals <- lapply(MoMAColors::MoMAPalettes, function(x) x[[1]])
 ## musculusColors -------------------------------------------------------------
 musculusColors_pals <- lapply(musculusColors::Bm_palettes, function(x) x[1, ])
 
+## mythos
+mythos_pals <- setNames(
+  lapply(mythos::mythos_names("categorical"),
+         mythos::mythos),
+  mythos::mythos_names("categorical")
+)
+
 ## nationalparkcolors ---------------------------------------------------------
 nationalparkcolors_pals <- nationalparkcolors::park_palettes
 
@@ -597,6 +604,7 @@ palettes_d <- list(
   miscpalettes = miscpalettes_pals,
   MoMAColors = MoMAColors_pals,
   musculusColors = musculusColors_pals,
+  mythos = mythos_pals,
   palettesForR = palettesForR_pals,
   peRReo = peRReo_pals,
   poisonfrogs = poisonfrogs_pals,

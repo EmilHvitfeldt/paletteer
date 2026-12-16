@@ -154,6 +154,12 @@ paletteer_c_harrypotter <- function(name, n) {
   harrypotter::hp(n = n, option = name)
 }
 
+#' @rdname paleteer-c-wrapper
+paletteer_c_mythos <- function(name, n) {
+  check_installed("mythos")
+  mythos::mythos_continuous(name, n = n)
+}
+
 #' paletteer_c_gameofthrones <- function(name, n) {
 #'   check_installed("gameofthrones")
 #'   gameofthrones::got(n = n, option = name)
@@ -171,6 +177,7 @@ wrapper_c <- list(
   ggthemes = paletteer_c_ggthemes,
   grDevices = paletteer_c_grDevices,
   harrypotter = paletteer_c_harrypotter,
+  mythos = paletteer_c_mythos,
   oompaBase = paletteer_c_oompaBase,
   palr = paletteer_c_palr,
   pals = paletteer_c_pals,

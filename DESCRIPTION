@@ -27,6 +27,7 @@ Suggests:
     ggthemes (>= 4.0.0),
     harrypotter (>= 2.1.0),
     knitr,
+    mythos (>= 0.8.1),
     oompaBase,
     palr,
     pals,
@@ -41,3 +42,4 @@ Encoding: UTF-8
 LazyData: true
 Roxygen: list(markdown = TRUE)
 Config/roxygen2/version: 8.1.0
+RoxygenNote: 7.3.3
