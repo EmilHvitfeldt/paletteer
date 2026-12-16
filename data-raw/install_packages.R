@@ -14,3 +14,5 @@ df$`FALSE` |>
   filter(!Name %in% "MapPalettes") |> # Too hard to install
   pull(Github) |>
   pak::pak()
+
+remotes::install_github("KayeARK/mythos")

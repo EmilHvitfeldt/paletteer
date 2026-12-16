@@ -3,6 +3,7 @@
 # paletteer 1.7.1
 
 * Made changes to tests to allow for easy CRAN admission of other packages.
+* Added 60 colour palettes from the mythos package.
 
 # paletteer 1.7.0
 

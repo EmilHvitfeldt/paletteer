@@ -24,7 +24,6 @@ Useful links:
 
 Authors:
 \itemize{
-  \item Emil Hvitfeldt \email{emilhhvitfeldt@gmail.com}
   \item See AUTHORS file.
 }
 
