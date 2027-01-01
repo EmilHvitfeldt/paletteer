@@ -157,7 +157,8 @@ paletteer_c_harrypotter <- function(name, n) {
 #' @rdname paleteer-c-wrapper
 paletteer_c_mythos <- function(name, n) {
   check_installed("mythos")
-  mythos::mythos_continuous(name, n = n)
+  mythos_continuous <- getExportedValue("mythos", "mythos_continuous")
+  mythos_continuous(name, n = n)
 }
 
 #' paletteer_c_gameofthrones <- function(name, n) {
