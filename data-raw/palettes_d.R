@@ -144,16 +144,18 @@ ggpomological_pals <- list(
 ggprism_pals <- ggprism::ggprism_data$colour_palettes
 
 ## ggsci ----------------------------------------------------------------------
+# gephi holds palette generator parameters (hue, chroma, lightness ranges), not colors
+ggsci_db <- ggsci:::ggsci_db[setdiff(names(ggsci:::ggsci_db), "gephi")]
 ggsci_names <- mapply(
   function(x, y) {
     paste(names(x), y, sep = "_")
   },
-  ggsci:::ggsci_db,
-  names(ggsci:::ggsci_db)
+  ggsci_db,
+  names(ggsci_db)
 ) |>
   unlist() |>
   unname()
-ggsci_pals <- lapply(purrr::flatten(ggsci:::ggsci_db), unname)
+ggsci_pals <- lapply(purrr::flatten(ggsci_db), unname)
 names(ggsci_pals) <- ggsci_names
 
 ## ggthemes -------------------------------------------------------------------
@@ -208,8 +210,9 @@ names(ggthemes_hc_pals) <- paste("hc", names(ggthemes_hc_pals), sep = "_")
 names(ggthemes_hc_pals) <- gsub(" ", "_", names(ggthemes_hc_pals))
 
 ## ggthemes economist
+# only bg and fg have a `value` column, palette and scales have a different shape
 ggthemes_economist_pals <- lapply(
-  ggthemes::ggthemes_data$economist,
+  ggthemes::ggthemes_data$economist[c("bg", "fg")],
   function(x) x$value
 )
 names(ggthemes_economist_pals) <- paste(

@@ -5,7 +5,7 @@
 \alias{palettes_d_names}
 \title{Data Frame of all fixed discrete palettes}
 \format{
-A data.frame of 2556 observations with 4
+A data.frame of 2587 observations with 4
 variables:
 \describe{
 \item{package}{character, name of package}
