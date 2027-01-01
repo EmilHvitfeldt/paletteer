@@ -14,7 +14,5 @@ export(scale_fill_paletteer_c)
 export(scale_fill_paletteer_d)
 import(rlang)
 importFrom(rematch2,re_match)
-importFrom(utils,
-  modifyList,
-  rc.options
-)
+importFrom(utils,modifyList)
+importFrom(utils,rc.options)
