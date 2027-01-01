@@ -529,6 +529,17 @@ fishualize::Zanclus_cornutus
 fishualize::Zapteryx_brevirostris
 fishualize::Zebrasoma_velifer
 fishualize::Zebrasoma_xanthurum
+flexoki::base
+flexoki::blue
+flexoki::cyan
+flexoki::dark
+flexoki::green
+flexoki::light
+flexoki::magenta
+flexoki::orange
+flexoki::purple
+flexoki::red
+flexoki::yellow
 futurevisions::atomic_blue
 futurevisions::atomic_clock
 futurevisions::atomic_orange
