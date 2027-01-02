@@ -3,9 +3,9 @@
 \docType{data}
 \name{palettes_dynamic_names}
 \alias{palettes_dynamic_names}
-\title{Data Frame of all fixed discrete palettes}
+\title{Data Frame of all dynamic palettes}
 \format{
-A data.frame of 25 observations with
+A data.frame of 26 observations with
 4 variables:
 \describe{
 \item{package}{character, name of package}
@@ -23,7 +23,7 @@ A data.frame of the names and other characteristics of the dynamic palettes
 included in this package.
 }
 \details{
-Contains palettes from the following packages: cartography and ggthemes.
+Contains palettes from accesspal, cartography, and ggthemes.
 
 Full list of palette can be found here \code{\link{palettes_dynamic}}.
 }

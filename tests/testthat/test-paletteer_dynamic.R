@@ -4,6 +4,17 @@ test_that("paletteer_dynamic return correct number of colors", {
   expect_length(paletteer_dynamic("ggthemes_solarized::green", 8), 8)
 })
 
+test_that("accesspal rings use the order for the requested size", {
+  for (n in seq_len(8)) {
+    expect_length(paletteer_dynamic("accesspal::ring", n), n)
+  }
+
+  expect_equal(
+    paletteer_dynamic("accesspal::ring", 5),
+    prismatic::color(c("#150F82", "#FFF547", "#107B72", "#1A0108", "#A8E4D2"))
+  )
+})
+
 test_that("paletteer_dynamic returns characters", {
   expect_type(paletteer_dynamic("ggthemes_solarized::green", 3), "character")
 })

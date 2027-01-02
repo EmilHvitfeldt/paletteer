@@ -1,3 +1,4 @@
+accesspal::ring
 cartography::blue.pal
 cartography::orange.pal
 cartography::red.pal

@@ -17,6 +17,7 @@ RColorBrewer,NA,NA,TRUE,1.1-3
 RSkittleBrewer,alyssafrazee/RSkittleBrewer,1.1,FALSE,NA
 Rdune,nvietto/Rdune,1.1.2.9000,TRUE,1.1.2
 Redmonder,pmdci/redmonder,0.2.0,TRUE,0.2.0
+accesspal,M-Colley/accesspal,0.1.0,FALSE,NA
 amerika,pdwaggoner/amerika,0.1.1,TRUE,0.1.1
 awtools,awhstin/awtools,0.2.1,FALSE,NA
 basetheme,karoliskoncevicius/basetheme,0.1.3,TRUE,0.1.3

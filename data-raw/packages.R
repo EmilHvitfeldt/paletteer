@@ -1,6 +1,7 @@
 library(dplyr)
 paletteer_packages <- tibble::tribble(
   ~Name                  , ~Github                            , ~github_ver   , ~CRAN , ~CRAN_ver ,
+  "accesspal"            , "M-Colley/accesspal"               , "0.1.0"       , FALSE , NA        ,
   "amerika"              , "pdwaggoner/amerika"               , "0.1.1"       , TRUE  , "0.1.1"   ,
   "awtools"              , "awhstin/awtools"                  , "0.2.1"       , FALSE , NA        ,
   "basetheme"            , "karoliskoncevicius/basetheme"     , "0.1.3"       , TRUE  , "0.1.3"   ,

@@ -60,7 +60,7 @@ you need for a smooth transition of color:
 
 ![](man/figures/README-unnamed-chunk-4-1.png)<!-- -->
 
-This package includes 2924 palettes from 79 different packages and
+This package includes 2927 palettes from 80 different packages and
 information about these can be found in the following data.frames:
 `palettes_c_names`, `palettes_d_names` and `palettes_dynamic_names`.
 Additionally this [github
@@ -157,6 +157,7 @@ paletteer_c("nord::frost")
 | RSkittleBrewer | [alyssafrazee/RSkittleBrewer - 1.1](https://github.com/alyssafrazee/RSkittleBrewer) | \- |
 | Rdune | [nvietto/Rdune - 1.1.2.9000](https://github.com/nvietto/Rdune) | [1.1.2](https://CRAN.R-project.org/package=Rdune) |
 | Redmonder | [pmdci/redmonder - 0.2.0](https://github.com/pmdci/redmonder) | [0.2.0](https://CRAN.R-project.org/package=Redmonder) |
+| accesspal | [M-Colley/accesspal - 0.1.0](https://github.com/M-Colley/accesspal) | \- |
 | amerika | [pdwaggoner/amerika - 0.1.1](https://github.com/pdwaggoner/amerika) | [0.1.1](https://CRAN.R-project.org/package=amerika) |
 | awtools | [awhstin/awtools - 0.2.1](https://github.com/awhstin/awtools) | \- |
 | basetheme | [karoliskoncevicius/basetheme - 0.1.3](https://github.com/karoliskoncevicius/basetheme) | [0.1.3](https://CRAN.R-project.org/package=basetheme) |

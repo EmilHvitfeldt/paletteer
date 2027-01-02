@@ -1,4 +1,6 @@
 package,palette,length,type,novelty
+accesspal,dark,6,qualitative,FALSE
+accesspal,light,6,qualitative,FALSE
 amerika,Dem_Ind_Rep3,3,divergent,FALSE
 amerika,Dem_Ind_Rep5,5,divergent,FALSE
 amerika,Dem_Ind_Rep7,7,divergent,FALSE
