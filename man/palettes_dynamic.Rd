@@ -5,7 +5,7 @@
 \alias{palettes_dynamic}
 \title{Complete list of dynamic palettes}
 \format{
-A list of 3 lists.
+A list of 4 lists.
 }
 \usage{
 palettes_dynamic
@@ -17,8 +17,12 @@ being the palettes available in that package, and the third level being the
 palettes for various lengths.
 }
 \details{
-Contains palettes from the following packages: cartography and ggthemes.
+Contains palettes from accesspal, cartography, and ggthemes.
 
 Full list of palette names can be found here \code{\link{palettes_dynamic_names}}.
+
+For \code{accesspal::ring}, request the number of visible sectors. The last
+color and the first color are neighbors. Preserve the order and use a
+contrasting outline where a pale fill meets a light background.
 }
 \keyword{datasets}

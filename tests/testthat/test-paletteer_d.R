@@ -1,6 +1,8 @@
 test_that("paletteer_d return correct number of colors", {
   expect_length(paletteer_d("wesanderson::Royal1", 3), 3)
   expect_length(paletteer_d("grDevices::blues9", 9), 9)
+  expect_length(paletteer_d("accesspal::light"), 6)
+  expect_length(paletteer_d("accesspal::dark"), 6)
 })
 
 test_that("paletteer_d returns characters", {

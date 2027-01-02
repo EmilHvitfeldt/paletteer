@@ -18,6 +18,8 @@ pal_viz <- function() {
 
 palettes_d_names <- tibble::tribble(
   ~package               , ~palette                                            , ~length , ~type         , ~novelty ,
+  "accesspal"            , "dark"                                              ,   6L    , "qualitative" , FALSE    ,
+  "accesspal"            , "light"                                             ,   6L    , "qualitative" , FALSE    ,
   "amerika"              , "Dem_Ind_Rep3"                                      ,   3L    , "divergent"   , FALSE    ,
   "amerika"              , "Dem_Ind_Rep5"                                      ,   5L    , "divergent"   , FALSE    ,
   "amerika"              , "Dem_Ind_Rep7"                                      ,   7L    , "divergent"   , FALSE    ,

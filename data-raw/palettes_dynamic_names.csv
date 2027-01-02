@@ -1,4 +1,5 @@
 package,palette,length,type
+accesspal,ring,8,qualitative
 cartography,blue.pal,20,sequential
 cartography,orange.pal,20,sequential
 cartography,red.pal,20,sequential

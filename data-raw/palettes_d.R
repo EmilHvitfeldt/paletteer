@@ -1,5 +1,11 @@
 library(magrittr)
 
+## accesspal -------------------------------------------------------------------
+accesspal_pals <- list(
+  light = accesspal::access_pal(6),
+  dark = accesspal::access_pal(6, theme = "dark")
+)
+
 ## amerika ---------------------------------------------------------------------
 amerika_pals <- amerika::amerika_palettes
 
@@ -554,6 +560,7 @@ yarrr_pals <- mapply(yarrr::piratepal, yarrr_names) |>
 
 # discrete fixed number of colors ---------------------------------------------
 palettes_d <- list(
+  accesspal = accesspal_pals,
   amerika = amerika_pals,
   awtools = awtools_pals,
   basetheme = basetheme_pals,

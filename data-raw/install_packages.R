@@ -1,4 +1,6 @@
 # install.packages("devtools")
+# For a paletteer release that predates accesspal, first run:
+# pak::pak("M-Colley/accesspal")
 library(paletteer)
 library(tidyverse)
 

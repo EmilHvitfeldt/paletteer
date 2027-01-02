@@ -1,5 +1,6 @@
 # paletteer (development version)
 
+* Added two fixed palettes from accesspal and a dynamic ring palette for up to eight sectors.
 * Updated palettes from ggthemes. 26 palettes have been added, `hc_bg` and `hc_fg` have more colors, and 3 palettes have been renamed to follow upstream: `Red_Blue_Brown` is now `Blue_Red_Brown`, `excel_Office_Theme` is now `excel_Office_2013`, and `excel_Office_2007_2010` is now `excel_Office_2007`.
 * Updated palettes from ltc. 11 palettes have been added, `heatmap` has been renamed to `heatmap0`, and `crbhits` and `ten_colors` have been removed to follow upstream (`ten_colors` is the same as `hat`).
 * Updated the `pal_unikn_pair` palette from unikn.

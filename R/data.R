@@ -7,6 +7,8 @@
 #' Contains palettes from the following packages:
 #' `r paste(sort(names(palettes_d)), collapse = ", ")`.
 #'
+#' Use `accesspal::light` on white and `accesspal::dark` on `#101820`.
+#'
 #' data.frame of palette names can be found here \code{\link{palettes_d_names}}.
 #'
 #' @format A list of `r length(palettes_d)` lists.
@@ -39,19 +41,23 @@
 #' being the palettes available in that package, and the third level being the
 #' palettes for various lengths.
 #'
-#' Contains palettes from the following packages: cartography and ggthemes.
+#' Contains palettes from accesspal, cartography, and ggthemes.
 #'
 #' Full list of palette names can be found here \code{\link{palettes_dynamic_names}}.
 #'
-#' @format A list of 3 lists.
+#' For `accesspal::ring`, request the number of visible sectors. The last
+#' color and the first color are neighbors. Preserve the order and use a
+#' contrasting outline where a pale fill meets a light background.
+#'
+#' @format A list of `r length(palettes_dynamic)` lists.
 "palettes_dynamic"
 
-#' Data Frame of all fixed discrete palettes
+#' Data Frame of all dynamic palettes
 #'
 #' A data.frame of the names and other characteristics of the dynamic palettes
 #' included in this package.
 #'
-#' Contains palettes from the following packages: cartography and ggthemes.
+#' Contains palettes from accesspal, cartography, and ggthemes.
 #'
 #' Full list of palette can be found here \code{\link{palettes_dynamic}}.
 #'
